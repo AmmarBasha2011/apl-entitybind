@@ -1,0 +1,20 @@
+{
+  "name": "entitybind",
+  "package": "entitybind",
+  "version": "1.0.0",
+  "title": "مكتبة entitybind — مكتبة entitybind للغة APL للغة APL",
+  "description": "مكتبة entitybind للغة APL. كلمات عربية للغة APL تلف حزمة entitybind.",
+  "entry": "entitybind_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "entitybind"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "entitybind"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-entitybind"
+}
