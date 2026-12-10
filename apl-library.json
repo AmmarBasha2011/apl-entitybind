@@ -3,7 +3,7 @@
  "package": "entitybind",
  "version": "1.0.0",
  "title": "مكتبة entitybind للغة APL",
- "description": "مكتبة entitybind للغة APL. كلمات عربية للغة APL تلف حزمة entitybind.",
+ "description": "ربط وكلاء البرمجة بخدمة EntityBind بأسماء عربية: عناوين المنتجات ومساراتها.",
  "entry": "entitybind_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
